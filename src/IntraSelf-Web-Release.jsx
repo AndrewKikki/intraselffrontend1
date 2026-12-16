@@ -1,5 +1,10 @@
 import { useState, useEffect, useRef } from "react";
-
+function trackSignup() {
+  if (typeof window.gtag !== 'function') return;
+  window.gtag('event', 'conversion', {
+    send_to: 'AW-18460387986/VQASCP7-h84dEJLVzOJE',
+  });
+}
 // ═══════════════════════════════════════════════════════════
 // INTRASELF — WEB VERSION
 // ═══════════════════════════════════════════════════════════
