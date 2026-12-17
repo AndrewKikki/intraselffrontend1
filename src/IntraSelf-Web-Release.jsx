@@ -2244,6 +2244,7 @@ function AuthPage({ onAuth, onCancel }) {
       });
       const data = await res.json();
       if (!res.ok) throw new Error(data.error || `${mode === "signup" ? "Sign up" : "Sign in"} failed.`);
+      if (mode === "signup") trackSignup();
 
       onAuth(data.user, data.token);
     } catch (err) {
